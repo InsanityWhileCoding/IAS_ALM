@@ -1,0 +1,213 @@
+ALM AES Cryptography Demonstration
+
+This text file is a human-readable example for the AES client-server project.
+The client reads this document, displays the original plaintext, encrypts it
+using AES with the PyCryptodome package, displays the resulting ciphertext,
+and transfers the encrypted data to the server through a TCP socket.
+
+The server receives the ciphertext, decrypts it using the same AES key,
+displays the recovered plaintext, and stores the received document.
+
+This demonstration is intended for an Adaptive Learning Module project.
+It shows how confidentiality can be provided by transforming readable
+information into ciphertext before transmission.
+
+Important concepts demonstrated:
+1. Plaintext is the original readable information.
+2. AES is used to transform plaintext into ciphertext.
+3. TCP sockets provide the communication channel.
+4. The receiver decrypts ciphertext back into plaintext.
+5. The transmitted client document must be exactly 10 KB.
+
+This file contains ordinary English sentences so that the plaintext can
+be clearly displayed during a classroom demonstration.
+ALM AES Cryptography Demonstration
+
+This text file is a human-readable example for the AES client-server project.
+The client reads this document, displays the original plaintext, encrypts it
+using AES with the PyCryptodome package, displays the resulting ciphertext,
+and transfers the encrypted data to the server through a TCP socket.
+
+The server receives the ciphertext, decrypts it using the same AES key,
+displays the recovered plaintext, and stores the received document.
+
+This demonstration is intended for an Adaptive Learning Module project.
+It shows how confidentiality can be provided by transforming readable
+information into ciphertext before transmission.
+
+Important concepts demonstrated:
+1. Plaintext is the original readable information.
+2. AES is used to transform plaintext into ciphertext.
+3. TCP sockets provide the communication channel.
+4. The receiver decrypts ciphertext back into plaintext.
+5. The transmitted client document must be exactly 10 KB.
+
+This file contains ordinary English sentences so that the plaintext can
+be clearly displayed during a classroom demonstration.
+ALM AES Cryptography Demonstration
+
+This text file is a human-readable example for the AES client-server project.
+The client reads this document, displays the original plaintext, encrypts it
+using AES with the PyCryptodome package, displays the resulting ciphertext,
+and transfers the encrypted data to the server through a TCP socket.
+
+The server receives the ciphertext, decrypts it using the same AES key,
+displays the recovered plaintext, and stores the received document.
+
+This demonstration is intended for an Adaptive Learning Module project.
+It shows how confidentiality can be provided by transforming readable
+information into ciphertext before transmission.
+
+Important concepts demonstrated:
+1. Plaintext is the original readable information.
+2. AES is used to transform plaintext into ciphertext.
+3. TCP sockets provide the communication channel.
+4. The receiver decrypts ciphertext back into plaintext.
+5. The transmitted client document must be exactly 10 KB.
+
+This file contains ordinary English sentences so that the plaintext can
+be clearly displayed during a classroom demonstration.
+ALM AES Cryptography Demonstration
+
+This text file is a human-readable example for the AES client-server project.
+The client reads this document, displays the original plaintext, encrypts it
+using AES with the PyCryptodome package, displays the resulting ciphertext,
+and transfers the encrypted data to the server through a TCP socket.
+
+The server receives the ciphertext, decrypts it using the same AES key,
+displays the recovered plaintext, and stores the received document.
+
+This demonstration is intended for an Adaptive Learning Module project.
+It shows how confidentiality can be provided by transforming readable
+information into ciphertext before transmission.
+
+Important concepts demonstrated:
+1. Plaintext is the original readable information.
+2. AES is used to transform plaintext into ciphertext.
+3. TCP sockets provide the communication channel.
+4. The receiver decrypts ciphertext back into plaintext.
+5. The transmitted client document must be exactly 10 KB.
+
+This file contains ordinary English sentences so that the plaintext can
+be clearly displayed during a classroom demonstration.
+ALM AES Cryptography Demonstration
+
+This text file is a human-readable example for the AES client-server project.
+The client reads this document, displays the original plaintext, encrypts it
+using AES with the PyCryptodome package, displays the resulting ciphertext,
+and transfers the encrypted data to the server through a TCP socket.
+
+The server receives the ciphertext, decrypts it using the same AES key,
+displays the recovered plaintext, and stores the received document.
+
+This demonstration is intended for an Adaptive Learning Module project.
+It shows how confidentiality can be provided by transforming readable
+information into ciphertext before transmission.
+
+Important concepts demonstrated:
+1. Plaintext is the original readable information.
+2. AES is used to transform plaintext into ciphertext.
+3. TCP sockets provide the communication channel.
+4. The receiver decrypts ciphertext back into plaintext.
+5. The transmitted client document must be exactly 10 KB.
+
+This file contains ordinary English sentences so that the plaintext can
+be clearly displayed during a classroom demonstration.
+ALM AES Cryptography Demonstration
+
+This text file is a human-readable example for the AES client-server project.
+The client reads this document, displays the original plaintext, encrypts it
+using AES with the PyCryptodome package, displays the resulting ciphertext,
+and transfers the encrypted data to the server through a TCP socket.
+
+The server receives the ciphertext, decrypts it using the same AES key,
+displays the recovered plaintext, and stores the received document.
+
+This demonstration is intended for an Adaptive Learning Module project.
+It shows how confidentiality can be provided by transforming readable
+information into ciphertext before transmission.
+
+Important concepts demonstrated:
+1. Plaintext is the original readable information.
+2. AES is used to transform plaintext into ciphertext.
+3. TCP sockets provide the communication channel.
+4. The receiver decrypts ciphertext back into plaintext.
+5. The transmitted client document must be exactly 10 KB.
+
+This file contains ordinary English sentences so that the plaintext can
+be clearly displayed during a classroom demonstration.
+ALM AES Cryptography Demonstration
+
+This text file is a human-readable example for the AES client-server project.
+The client reads this document, displays the original plaintext, encrypts it
+using AES with the PyCryptodome package, displays the resulting ciphertext,
+and transfers the encrypted data to the server through a TCP socket.
+
+The server receives the ciphertext, decrypts it using the same AES key,
+displays the recovered plaintext, and stores the received document.
+
+This demonstration is intended for an Adaptive Learning Module project.
+It shows how confidentiality can be provided by transforming readable
+information into ciphertext before transmission.
+
+Important concepts demonstrated:
+1. Plaintext is the original readable information.
+2. AES is used to transform plaintext into ciphertext.
+3. TCP sockets provide the communication channel.
+4. The receiver decrypts ciphertext back into plaintext.
+5. The transmitted client document must be exactly 10 KB.
+
+This file contains ordinary English sentences so that the plaintext can
+be clearly displayed during a classroom demonstration.
+ALM AES Cryptography Demonstration
+
+This text file is a human-readable example for the AES client-server project.
+The client reads this document, displays the original plaintext, encrypts it
+using AES with the PyCryptodome package, displays the resulting ciphertext,
+and transfers the encrypted data to the server through a TCP socket.
+
+The server receives the ciphertext, decrypts it using the same AES key,
+displays the recovered plaintext, and stores the received document.
+
+This demonstration is intended for an Adaptive Learning Module project.
+It shows how confidentiality can be provided by transforming readable
+information into ciphertext before transmission.
+
+Important concepts demonstrated:
+1. Plaintext is the original readable information.
+2. AES is used to transform plaintext into ciphertext.
+3. TCP sockets provide the communication channel.
+4. The receiver decrypts ciphertext back into plaintext.
+5. The transmitted client document must be exactly 10 KB.
+
+This file contains ordinary English sentences so that the plaintext can
+be clearly displayed during a classroom demonstration.
+ALM AES Cryptography Demonstration
+
+This text file is a human-readable example for the AES client-server project.
+The client reads this document, displays the original plaintext, encrypts it
+using AES with the PyCryptodome package, displays the resulting ciphertext,
+and transfers the encrypted data to the server through a TCP socket.
+
+The server receives the ciphertext, decrypts it using the same AES key,
+displays the recovered plaintext, and stores the received document.
+
+This demonstration is intended for an Adaptive Learning Module project.
+It shows how confidentiality can be provided by transforming readable
+information into ciphertext before transmission.
+
+Important concepts demonstrated:
+1. Plaintext is the original readable information.
+2. AES is used to transform plaintext into ciphertext.
+3. TCP sockets provide the communication channel.
+4. The receiver decrypts ciphertext back into plaintext.
+5. The transmitted client document must be exactly 10 KB.
+
+This file contains ordinary English sentences so that the plaintext can
+be clearly displayed during a classroom demonstration.
+ALM AES Cryptography Demonstration
+
+This text file is a human-readable example for the AES client-server project.
+The client reads this document, displays the original plaintext, encrypts it
+using AES with the PyCryptodome package, displays the resulting ciphertext,
+and transfers the encrypted data to the server through 

@@ -1,0 +1,205 @@
+Cryptography and Secure Communication
+
+Cryptography is the practice of protecting information by transforming it
+into a form that unauthorized people cannot easily understand. The original
+readable information is called plaintext. After encryption, the result is
+called ciphertext.
+
+In this project, the client and server communicate using TCP sockets. The
+client prepares a human-readable text document and encrypts the document
+before sending it across the network. The server receives the encrypted
+data and decrypts it to recover the original document.
+
+Advanced Encryption Standard, commonly called AES, is a symmetric-key
+encryption algorithm. Symmetric encryption means that the same secret key
+is used for encryption and decryption. AES supports key sizes of 128, 192,
+and 256 bits.
+
+PyCryptodome is a Python package that provides implementations of several
+cryptographic algorithms. The project uses PyCryptodome to create an AES
+cipher and perform encryption and decryption.
+
+The purpose of this experiment is not only to demonstrate encryption but
+also to show the complete flow of secure file transfer. The plaintext is
+visible before encryption, the ciphertext is displayed after encryption,
+and the server displays the decrypted plaintext after receiving it.
+
+A TCP socket is used because it provides a reliable byte stream between
+the client and server. The application adds a message length before each
+encrypted file so that the receiver knows exactly how many bytes belong to
+one message.
+
+The client-side requirement is an exactly 10 KB human-readable text file.
+The server decrypts this file and verifies its size after decryption.
+The server can then send a different text file back to the client.
+
+This experiment helps demonstrate the difference between plaintext and
+ciphertext and explains why encryption is important when sensitive data is
+transmitted over a network.
+Cryptography and Secure Communication
+
+Cryptography is the practice of protecting information by transforming it
+into a form that unauthorized people cannot easily understand. The original
+readable information is called plaintext. After encryption, the result is
+called ciphertext.
+
+In this project, the client and server communicate using TCP sockets. The
+client prepares a human-readable text document and encrypts the document
+before sending it across the network. The server receives the encrypted
+data and decrypts it to recover the original document.
+
+Advanced Encryption Standard, commonly called AES, is a symmetric-key
+encryption algorithm. Symmetric encryption means that the same secret key
+is used for encryption and decryption. AES supports key sizes of 128, 192,
+and 256 bits.
+
+PyCryptodome is a Python package that provides implementations of several
+cryptographic algorithms. The project uses PyCryptodome to create an AES
+cipher and perform encryption and decryption.
+
+The purpose of this experiment is not only to demonstrate encryption but
+also to show the complete flow of secure file transfer. The plaintext is
+visible before encryption, the ciphertext is displayed after encryption,
+and the server displays the decrypted plaintext after receiving it.
+
+A TCP socket is used because it provides a reliable byte stream between
+the client and server. The application adds a message length before each
+encrypted file so that the receiver knows exactly how many bytes belong to
+one message.
+
+The client-side requirement is an exactly 10 KB human-readable text file.
+The server decrypts this file and verifies its size after decryption.
+The server can then send a different text file back to the client.
+
+This experiment helps demonstrate the difference between plaintext and
+ciphertext and explains why encryption is important when sensitive data is
+transmitted over a network.
+Cryptography and Secure Communication
+
+Cryptography is the practice of protecting information by transforming it
+into a form that unauthorized people cannot easily understand. The original
+readable information is called plaintext. After encryption, the result is
+called ciphertext.
+
+In this project, the client and server communicate using TCP sockets. The
+client prepares a human-readable text document and encrypts the document
+before sending it across the network. The server receives the encrypted
+data and decrypts it to recover the original document.
+
+Advanced Encryption Standard, commonly called AES, is a symmetric-key
+encryption algorithm. Symmetric encryption means that the same secret key
+is used for encryption and decryption. AES supports key sizes of 128, 192,
+and 256 bits.
+
+PyCryptodome is a Python package that provides implementations of several
+cryptographic algorithms. The project uses PyCryptodome to create an AES
+cipher and perform encryption and decryption.
+
+The purpose of this experiment is not only to demonstrate encryption but
+also to show the complete flow of secure file transfer. The plaintext is
+visible before encryption, the ciphertext is displayed after encryption,
+and the server displays the decrypted plaintext after receiving it.
+
+A TCP socket is used because it provides a reliable byte stream between
+the client and server. The application adds a message length before each
+encrypted file so that the receiver knows exactly how many bytes belong to
+one message.
+
+The client-side requirement is an exactly 10 KB human-readable text file.
+The server decrypts this file and verifies its size after decryption.
+The server can then send a different text file back to the client.
+
+This experiment helps demonstrate the difference between plaintext and
+ciphertext and explains why encryption is important when sensitive data is
+transmitted over a network.
+Cryptography and Secure Communication
+
+Cryptography is the practice of protecting information by transforming it
+into a form that unauthorized people cannot easily understand. The original
+readable information is called plaintext. After encryption, the result is
+called ciphertext.
+
+In this project, the client and server communicate using TCP sockets. The
+client prepares a human-readable text document and encrypts the document
+before sending it across the network. The server receives the encrypted
+data and decrypts it to recover the original document.
+
+Advanced Encryption Standard, commonly called AES, is a symmetric-key
+encryption algorithm. Symmetric encryption means that the same secret key
+is used for encryption and decryption. AES supports key sizes of 128, 192,
+and 256 bits.
+
+PyCryptodome is a Python package that provides implementations of several
+cryptographic algorithms. The project uses PyCryptodome to create an AES
+cipher and perform encryption and decryption.
+
+The purpose of this experiment is not only to demonstrate encryption but
+also to show the complete flow of secure file transfer. The plaintext is
+visible before encryption, the ciphertext is displayed after encryption,
+and the server displays the decrypted plaintext after receiving it.
+
+A TCP socket is used because it provides a reliable byte stream between
+the client and server. The application adds a message length before each
+encrypted file so that the receiver knows exactly how many bytes belong to
+one message.
+
+The client-side requirement is an exactly 10 KB human-readable text file.
+The server decrypts this file and verifies its size after decryption.
+The server can then send a different text file back to the client.
+
+This experiment helps demonstrate the difference between plaintext and
+ciphertext and explains why encryption is important when sensitive data is
+transmitted over a network.
+Cryptography and Secure Communication
+
+Cryptography is the practice of protecting information by transforming it
+into a form that unauthorized people cannot easily understand. The original
+readable information is called plaintext. After encryption, the result is
+called ciphertext.
+
+In this project, the client and server communicate using TCP sockets. The
+client prepares a human-readable text document and encrypts the document
+before sending it across the network. The server receives the encrypted
+data and decrypts it to recover the original document.
+
+Advanced Encryption Standard, commonly called AES, is a symmetric-key
+encryption algorithm. Symmetric encryption means that the same secret key
+is used for encryption and decryption. AES supports key sizes of 128, 192,
+and 256 bits.
+
+PyCryptodome is a Python package that provides implementations of several
+cryptographic algorithms. The project uses PyCryptodome to create an AES
+cipher and perform encryption and decryption.
+
+The purpose of this experiment is not only to demonstrate encryption but
+also to show the complete flow of secure file transfer. The plaintext is
+visible before encryption, the ciphertext is displayed after encryption,
+and the server displays the decrypted plaintext after receiving it.
+
+A TCP socket is used because it provides a reliable byte stream between
+the client and server. The application adds a message length before each
+encrypted file so that the receiver knows exactly how many bytes belong to
+one message.
+
+The client-side requirement is an exactly 10 KB human-readable text file.
+The server decrypts this file and verifies its size after decryption.
+The server can then send a different text file back to the client.
+
+This experiment helps demonstrate the difference between plaintext and
+ciphertext and explains why encryption is important when sensitive data is
+transmitted over a network.
+Cryptography and Secure Communication
+
+Cryptography is the practice of protecting information by transforming it
+into a form that unauthorized people cannot easily understand. The original
+readable information is called plaintext. After encryption, the result is
+called ciphertext.
+
+In this project, the client and server communicate using TCP sockets. The
+client prepares a human-readable text document and encrypts the document
+before sending it across the network. The server receives the encrypted
+data and decrypts it to recover the original document.
+
+Advanced Encryption Standard, commonly called AES, is a symmetric-key
+encryption algorithm. Symmetric encryption means that the same secret key
+is used for encryption and decryption. AES supports key sizes of 128

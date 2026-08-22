@@ -1,0 +1,299 @@
+College Technology Demonstration
+
+Subject: AES Client-Server File Transfer
+
+This document is an example human-readable text file for an academic
+cryptography demonstration. It is intended to be selected by the client
+program and transferred securely to the server.
+
+The client first reads the plaintext from this file. The plaintext is
+normal English text and can be displayed directly on the terminal. The
+AES encryption process then converts the readable bytes into ciphertext.
+Because ciphertext is binary data, the program displays it using hexadecimal
+notation during the demonstration.
+
+After encryption, the client establishes a TCP connection with the server.
+The encrypted message is transmitted through the socket. The server reads
+the complete message, extracts the initialization vector and ciphertext,
+and uses the AES key to decrypt the data.
+
+After successful decryption, the server displays the recovered plaintext.
+The server also saves the recovered document as a separate text file so
+that the original content can be verified.
+
+The experiment demonstrates the following sequence:
+
+Client plaintext
+        |
+        v
+AES encryption
+        |
+        v
+Ciphertext
+        |
+        v
+TCP socket
+        |
+        v
+Server ciphertext
+        |
+        v
+AES decryption
+        |
+        v
+Server plaintext
+
+For the assignment, the client document must contain exactly 10 KB of
+readable text. The file size is measured in bytes. Ten kilobytes in this
+project means 10 * 1024 = 10240 bytes.
+
+Students can use this document as a simple demonstration file. It contains
+no special binary data, so the plaintext can be displayed clearly before
+and after the encryption process.
+
+The main objective is to understand how symmetric-key encryption can be
+combined with network programming to transfer information securely.
+College Technology Demonstration
+
+Subject: AES Client-Server File Transfer
+
+This document is an example human-readable text file for an academic
+cryptography demonstration. It is intended to be selected by the client
+program and transferred securely to the server.
+
+The client first reads the plaintext from this file. The plaintext is
+normal English text and can be displayed directly on the terminal. The
+AES encryption process then converts the readable bytes into ciphertext.
+Because ciphertext is binary data, the program displays it using hexadecimal
+notation during the demonstration.
+
+After encryption, the client establishes a TCP connection with the server.
+The encrypted message is transmitted through the socket. The server reads
+the complete message, extracts the initialization vector and ciphertext,
+and uses the AES key to decrypt the data.
+
+After successful decryption, the server displays the recovered plaintext.
+The server also saves the recovered document as a separate text file so
+that the original content can be verified.
+
+The experiment demonstrates the following sequence:
+
+Client plaintext
+        |
+        v
+AES encryption
+        |
+        v
+Ciphertext
+        |
+        v
+TCP socket
+        |
+        v
+Server ciphertext
+        |
+        v
+AES decryption
+        |
+        v
+Server plaintext
+
+For the assignment, the client document must contain exactly 10 KB of
+readable text. The file size is measured in bytes. Ten kilobytes in this
+project means 10 * 1024 = 10240 bytes.
+
+Students can use this document as a simple demonstration file. It contains
+no special binary data, so the plaintext can be displayed clearly before
+and after the encryption process.
+
+The main objective is to understand how symmetric-key encryption can be
+combined with network programming to transfer information securely.
+College Technology Demonstration
+
+Subject: AES Client-Server File Transfer
+
+This document is an example human-readable text file for an academic
+cryptography demonstration. It is intended to be selected by the client
+program and transferred securely to the server.
+
+The client first reads the plaintext from this file. The plaintext is
+normal English text and can be displayed directly on the terminal. The
+AES encryption process then converts the readable bytes into ciphertext.
+Because ciphertext is binary data, the program displays it using hexadecimal
+notation during the demonstration.
+
+After encryption, the client establishes a TCP connection with the server.
+The encrypted message is transmitted through the socket. The server reads
+the complete message, extracts the initialization vector and ciphertext,
+and uses the AES key to decrypt the data.
+
+After successful decryption, the server displays the recovered plaintext.
+The server also saves the recovered document as a separate text file so
+that the original content can be verified.
+
+The experiment demonstrates the following sequence:
+
+Client plaintext
+        |
+        v
+AES encryption
+        |
+        v
+Ciphertext
+        |
+        v
+TCP socket
+        |
+        v
+Server ciphertext
+        |
+        v
+AES decryption
+        |
+        v
+Server plaintext
+
+For the assignment, the client document must contain exactly 10 KB of
+readable text. The file size is measured in bytes. Ten kilobytes in this
+project means 10 * 1024 = 10240 bytes.
+
+Students can use this document as a simple demonstration file. It contains
+no special binary data, so the plaintext can be displayed clearly before
+and after the encryption process.
+
+The main objective is to understand how symmetric-key encryption can be
+combined with network programming to transfer information securely.
+College Technology Demonstration
+
+Subject: AES Client-Server File Transfer
+
+This document is an example human-readable text file for an academic
+cryptography demonstration. It is intended to be selected by the client
+program and transferred securely to the server.
+
+The client first reads the plaintext from this file. The plaintext is
+normal English text and can be displayed directly on the terminal. The
+AES encryption process then converts the readable bytes into ciphertext.
+Because ciphertext is binary data, the program displays it using hexadecimal
+notation during the demonstration.
+
+After encryption, the client establishes a TCP connection with the server.
+The encrypted message is transmitted through the socket. The server reads
+the complete message, extracts the initialization vector and ciphertext,
+and uses the AES key to decrypt the data.
+
+After successful decryption, the server displays the recovered plaintext.
+The server also saves the recovered document as a separate text file so
+that the original content can be verified.
+
+The experiment demonstrates the following sequence:
+
+Client plaintext
+        |
+        v
+AES encryption
+        |
+        v
+Ciphertext
+        |
+        v
+TCP socket
+        |
+        v
+Server ciphertext
+        |
+        v
+AES decryption
+        |
+        v
+Server plaintext
+
+For the assignment, the client document must contain exactly 10 KB of
+readable text. The file size is measured in bytes. Ten kilobytes in this
+project means 10 * 1024 = 10240 bytes.
+
+Students can use this document as a simple demonstration file. It contains
+no special binary data, so the plaintext can be displayed clearly before
+and after the encryption process.
+
+The main objective is to understand how symmetric-key encryption can be
+combined with network programming to transfer information securely.
+College Technology Demonstration
+
+Subject: AES Client-Server File Transfer
+
+This document is an example human-readable text file for an academic
+cryptography demonstration. It is intended to be selected by the client
+program and transferred securely to the server.
+
+The client first reads the plaintext from this file. The plaintext is
+normal English text and can be displayed directly on the terminal. The
+AES encryption process then converts the readable bytes into ciphertext.
+Because ciphertext is binary data, the program displays it using hexadecimal
+notation during the demonstration.
+
+After encryption, the client establishes a TCP connection with the server.
+The encrypted message is transmitted through the socket. The server reads
+the complete message, extracts the initialization vector and ciphertext,
+and uses the AES key to decrypt the data.
+
+After successful decryption, the server displays the recovered plaintext.
+The server also saves the recovered document as a separate text file so
+that the original content can be verified.
+
+The experiment demonstrates the following sequence:
+
+Client plaintext
+        |
+        v
+AES encryption
+        |
+        v
+Ciphertext
+        |
+        v
+TCP socket
+        |
+        v
+Server ciphertext
+        |
+        v
+AES decryption
+        |
+        v
+Server plaintext
+
+For the assignment, the client document must contain exactly 10 KB of
+readable text. The file size is measured in bytes. Ten kilobytes in this
+project means 10 * 1024 = 10240 bytes.
+
+Students can use this document as a simple demonstration file. It contains
+no special binary data, so the plaintext can be displayed clearly before
+and after the encryption process.
+
+The main objective is to understand how symmetric-key encryption can be
+combined with network programming to transfer information securely.
+College Technology Demonstration
+
+Subject: AES Client-Server File Transfer
+
+This document is an example human-readable text file for an academic
+cryptography demonstration. It is intended to be selected by the client
+program and transferred securely to the server.
+
+The client first reads the plaintext from this file. The plaintext is
+normal English text and can be displayed directly on the terminal. The
+AES encryption process then converts the readable bytes into ciphertext.
+Because ciphertext is binary data, the program displays it using hexadecimal
+notation during the demonstration.
+
+After encryption, the client establishes a TCP connection with the server.
+The encrypted message is transmitted through the socket. The server reads
+the complete message, extracts the initialization vector and ciphertext,
+and uses the AES key to decrypt the data.
+
+After successful decryption, the server displays the recovered plaintext.
+The server also saves the recovered document as a separate text file so
+that the original content can be verified.
+
+The experiment demonstrates the 
