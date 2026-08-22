@@ -1,37 +1,63 @@
-# ALM AES Client-Server — macOS
+# AES Cryptography Client-Server
 
-## Requirements
-Python 3 and PyCryptodome.
+A simple Python client-server application that uses **AES encryption with PyCryptodome** and TCP sockets to securely transfer text files.
 
-Install:
+## Features
+
+* AES-256 encryption and decryption
+* TCP client-server communication
+* Client → Server: **10 KB text file**
+* Server → Client: **5 KB text file**
+* Displays plaintext and ciphertext
+* Uses PyCryptodome
+
+## Run
+
+Install PyCryptodome:
+
 ```bash
 python3 -m pip install pycryptodome
 ```
 
-## Files
-- `client.py` — sends exactly 10 KB text and receives 5 KB text.
-- `server.py` — receives 10 KB and sends a different 5 KB text.
-- `aes_cipher.py` — AES-256-CBC using PyCryptodome.
-- `protocol.py` — TCP framing.
-- `client_10KB.txt` — exact 10 KB sample.
-- `server_5KB.txt` — exact 5 KB sample.
+Start the server:
 
-## Run on macOS
-
-Terminal 1:
 ```bash
-cd ~/Downloads/ALM-AES-Cryptography-macOS
 python3 server.py
 ```
 
-Terminal 2:
+Open another terminal and run:
+
 ```bash
-cd ~/Downloads/ALM-AES-Cryptography-macOS
 python3 client.py
 ```
 
-The client may use the included 10 KB file or another `.txt` file that is exactly 10,240 bytes.
+Press **Enter** to use the default 10 KB text file.
 
-The program displays plaintext and ciphertext. AES ciphertext is displayed as hexadecimal because ciphertext is binary.
+## Output
 
-AES uses CBC mode with PKCS#7 padding. The IV is randomly generated for every transfer and is included at the beginning of the encrypted message. The demo key is hard-coded for the academic project; production systems should use secure key management and authenticated encryption such as AES-GCM.
+The program displays:
+
+```text
+Plaintext
+    ↓
+AES Encryption
+    ↓
+Ciphertext
+    ↓
+TCP Transfer
+    ↓
+AES Decryption
+    ↓
+Plaintext
+```
+
+## Files
+
+```text
+aes_cipher.py   - AES encryption/decryption
+client.py       - Client program
+server.py       - Server program
+protocol.py     - TCP communication
+client_10KB.txt - 10 KB client file
+server_5KB.txt  - 5 KB server file
+```
