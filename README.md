@@ -1,6 +1,6 @@
 # AES Cryptography Client-Server
 
-A simple Python client-server application that uses **AES encryption with PyCryptodome** and TCP sockets to securely transfer text files.
+A simple Python client-server application using **AES encryption, PyCryptodome, and TCP sockets**.
 
 ## Features
 
@@ -9,7 +9,7 @@ A simple Python client-server application that uses **AES encryption with PyCryp
 * Client → Server: **10 KB text file**
 * Server → Client: **5 KB text file**
 * Displays plaintext and ciphertext
-* Uses PyCryptodome
+* Human-readable `.txt` files
 
 ## Run
 
@@ -35,8 +35,6 @@ Press **Enter** to use the default 10 KB text file.
 
 ## Output
 
-The program displays:
-
 ```text
 Plaintext
     ↓
@@ -54,10 +52,24 @@ Plaintext
 ## Files
 
 ```text
-aes_cipher.py   - AES encryption/decryption
-client.py       - Client program
-server.py       - Server program
-protocol.py     - TCP communication
-client_10KB.txt - 10 KB client file
-server_5KB.txt  - 5 KB server file
+aes_cipher.py    - AES encryption and decryption
+client.py        - Client program
+server.py        - Server program
+protocol.py      - TCP communication
+client_10KB.txt  - 10 KB client text file
+server_5KB.txt   - 5 KB server text file
 ```
+
+## Screenshots
+
+### GitHub Repository
+
+![GitHub Repository](screenshots/github_repo.png)
+
+### Server Output
+
+![Server Output](screenshots/server.png)
+
+### Client Output
+
+![Client Output](screenshots/client.png)
