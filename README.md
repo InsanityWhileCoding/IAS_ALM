@@ -61,15 +61,14 @@ server_5KB.txt   - 5 KB server text file
 ```
 
 ## Screenshots
+### Client Output
 
-### GitHub Repository
-
-![GitHub Repository](screenshots/github_repo.png)
+![Client Output](screenshots/client.png)
 
 ### Server Output
 
 ![Server Output](screenshots/server.png)
 
-### Client Output
+### File Transfer
 
-![Client Output](screenshots/client.png)
+![File Transfer](screenshots/transfer.png)
