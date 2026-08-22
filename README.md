@@ -61,14 +61,15 @@ server_5KB.txt   - 5 KB server text file
 ```
 
 ## Screenshots
+
 ### Client Output
 
-![Client Output](screenshots/client.png)
+![Client Output](IAS/screenshots/client.png)
 
 ### Server Output
 
-![Server Output](screenshots/server.png)
+![Server Output](IAS/screenshots/server.png)
 
 ### File Transfer
 
-![File Transfer](screenshots/transfer.png)
+![File Transfer](IAS/screenshots/transfer.png)
